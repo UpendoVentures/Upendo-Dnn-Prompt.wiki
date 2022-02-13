@@ -5,6 +5,17 @@ When used, this command will enable or disable debug mode in DNN, in three diffe
 - Log4net configuration file (`DotNetNuke.log4net.config`)  
 - Host Settings (security > more > debug mode)  
 
+If doing this manually, it can take several minutes in some cases and is prone to human error.  Using this approach ensures you get all of the information you're looking for faster and without accidentally creating additional issues.  
+
+This prevents:  
+
+- Someone from forgetting to turn off one of the debug settings.  
+- Placing a typo in one of the configuration files.  
+- Using an incorrect value in one of the settings.  
+- Using incompatible values, such as forgetting to debug in one or more places.  
+
+So you're not only saving time, but you're reducing risk and this does not require direct access to the server. 
+
 ## Command 
 
 | **Command**  | **Description**                                                                                     |
