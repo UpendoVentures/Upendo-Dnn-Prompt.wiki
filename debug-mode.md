@@ -38,4 +38,17 @@ When turning ON debug mode:
 Debugging has been enabled throughout the site. All visitors will experience slow page loads for the next few moments.  
 ```  
 
-If an error occurs, it should be displayed to you in the Prompt window.  If not, you'll find it in the Log4net log files. 
+If an error occurs, it should be displayed to you in the Prompt window.  If not, you'll find it in the Log4net log files.  
+
+## Additional Notes  
+When debug is turned ON:   
+
+- The web.config file has debug mode turned on (`true`) in the `system.web` > `configuration` node.  
+- The log4net file begins to log `All`.  
+- The security > debug setting is turned on.  
+
+When debug is turned OFF:   
+
+- The web.config file has debug mode turned off (`false`) in the `system.web` > `configuration` node.  
+- The log4net file begins to log `Error`.  
+- The security > debug setting is turned off.  
