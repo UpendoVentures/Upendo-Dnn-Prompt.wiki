@@ -16,6 +16,8 @@ This prevents:
 
 So you're not only saving time, but you're reducing risk and this does not require direct access to the server. 
 
+**WARNING:**  When debugging is changed on the website, the website will automatically restart.  This not only clears cache, but it literally restarts the website, causing all page loads to experience slow load times for a few moments.  How long depends on the individual website.  
+
 ## Command 
 
 | **Command**  | **Description**                                                                                     |
