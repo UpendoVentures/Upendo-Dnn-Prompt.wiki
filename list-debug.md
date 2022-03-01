@@ -1,4 +1,4 @@
-# `debug-info`  
+# `list-debug`  
 When used, this command will display the status of the debug setting in:   
 
 - Website configuration file (`web.config`)  
@@ -15,7 +15,7 @@ You're not only saving time, but you're reducing risk and this does not require 
 
 | **Command**  | **Description**                                                                                     |
 |--------------|-----------------------------------------------------------------------------------------------------|
-| `debug-info` | This command is purely read-only and will display status results to you. |
+| `list-debug` | This command is purely read-only and will display status results to you. |
 
 ## Arguments  
 This prompt does not have any flags at this time. 
