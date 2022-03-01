@@ -1,11 +1,11 @@
-# `popup-mode`  
+# `set-popups`  
 This command allows you to enable or disable the administrative pop-ups in DNN CMS for one site or all sites in a single DNN instance.  
 
 ## Command 
 
 | **Command**  | **Description**                                                                                     |
 |--------------|-----------------------------------------------------------------------------------------------------|
-| `popup-mode` | Entering this command alone will assume the default values for the optional flags, described below. |
+| `set-popups` | Entering this command alone will assume the default values for the optional flags, described below. |
 
 ## Arguments  
 The flags below can help you determine exactly how to use this prompt.  
