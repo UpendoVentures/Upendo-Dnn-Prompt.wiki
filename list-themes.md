@@ -1,4 +1,4 @@
-# `themes-used`  
+# `list-themes`  
 When used, this command will all of the theme settings found in your DNN instance.  This includes:  
 
 * Host Settings  
@@ -14,7 +14,7 @@ This is only a listing at this time.  If you want this command to do more, pleas
 
 | **Command**  | **Description**                                                                                     |
 |--------------|-----------------------------------------------------------------------------------------------------|
-| `themes-used` | When you run this command, all theme settings found will be listed so you can review each of them. |
+| `list-themes` | When you run this command, all theme settings found will be listed so you can review each of them. |
 
 ## Arguments  
 This prompt does not have any flags at this time. 
