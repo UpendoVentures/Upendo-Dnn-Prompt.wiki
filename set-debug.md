@@ -1,4 +1,4 @@
-# `debug-mode`  
+# `set-debug`  
 When used, this command will enable or disable debug mode in DNN, in three different areas. 
 
 - Website configuration file (`web.config`)  
@@ -22,7 +22,7 @@ So you're not only saving time, but you're reducing risk and this does not requi
 
 | **Command**  | **Description**                                                                                     |
 |--------------|-----------------------------------------------------------------------------------------------------|
-| `debug-mode` | This command works like a toggle. Entering it will reverse the prior operation. If in debug, it gets turned off. If already off, it's turned on. |
+| `set-debug` | This command works like a toggle. Entering it will reverse the prior operation. If in debug, it gets turned off. If already off, it's turned on. |
 
 ## Arguments  
 This prompt does not have any flags at this time. 
