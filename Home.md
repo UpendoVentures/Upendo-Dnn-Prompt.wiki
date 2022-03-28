@@ -12,4 +12,4 @@ This extension for DNN installs the following commands in your DNN site.
 * [`set-popups`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-popups)  
 
 ## Video: How to Use DNN Prompt  
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ToEBjbpoFSE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[Video: How to Use DNN Prompt](https://www.youtube.com/watch?v=ToEBjbpoFSE&list=PLojRGd54eWTiK-0y8o5EBYVcCY2yzhTZk)  
