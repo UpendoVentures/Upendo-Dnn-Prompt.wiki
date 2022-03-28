@@ -10,3 +10,6 @@ This extension for DNN installs the following commands in your DNN site.
 * [`list-themes`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-themes)  
 * [`set-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-debug)  
 * [`set-popups`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-popups)  
+
+## Video: How to Use DNN Prompt  
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ToEBjbpoFSE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
