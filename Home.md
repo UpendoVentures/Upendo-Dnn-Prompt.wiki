@@ -1,5 +1,9 @@
 Welcome to the Upendo-Dnn-Prompt wiki!
 
+The Upendo Prompt extension is a useful utility to add several helpful commands to your DNN-based website. They are all aimed at saving time, reducing human error, and keeping your DNN instance clean.  
+
+See the video below for a quick demo of how it works!  
+
 # Prompt Commands  
 This extension for DNN installs the following commands in your DNN site.  
 
