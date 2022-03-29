@@ -4,6 +4,7 @@ Welcome to the Upendo-Dnn-Prompt wiki!
 This extension for DNN installs the following commands in your DNN site.  
 
 * [`delete-packages`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-packages)  
+* [`delete-tempfolder`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-tempfolder)  
 * [`impersonate`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/impersonate)  
 * [`list-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-debug)  
 * [`list-packages`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-packages)  
