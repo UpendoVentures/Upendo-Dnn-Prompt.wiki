@@ -13,16 +13,5 @@ This extension for DNN installs the following commands in your DNN site.
 * [`set-popups`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-popups)  
 
 ## Video: How to Use DNN Prompt  
-[Video: How to Use DNN Prompt](https://www.youtube.com/watch?v=ToEBjbpoFSE&list=PLojRGd54eWTiK-0y8o5EBYVcCY2yzhTZk)  
 
-![Video: How to Use DNN Prompt](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/blob/main/Assets/youtube-video-thumbnail-202203281628.png "Video: How to Use DNN Prompt")
-
-[![Video: How to Use DNN Prompt][https://github.com/UpendoVentures/Upendo-Dnn-Prompt/blob/main/Assets/youtube-video-thumbnail-202203281628.png]][https://www.youtube.com/watch?v=ToEBjbpoFSE&list=PLojRGd54eWTiK-0y8o5EBYVcCY2yzhTZk]
-
-
-[![Video: How to Use DNN Prompt][1]][1]
-
-[1]: https://github.com/UpendoVentures/Upendo-Dnn-Prompt/blob/main/Assets/youtube-video-thumbnail-202203281628.png
-"Video: How to Use DNN Prompt"
-
-[![Video: How to Use DNN Prompt](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/blob/main/Assets/youtube-video-thumbnail-202203281628.png)](https://www.youtube.com/watch?v=ToEBjbpoFSE&list=PLojRGd54eWTiK-0y8o5EBYVcCY2yzhTZk)
+[![Video: How to Use DNN Prompt](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/blob/main/Assets/youtube-video-thumbnail-202203281628.png)](https://www.youtube.com/watch?v=ToEBjbpoFSE&list=PLojRGd54eWTiK-0y8o5EBYVcCY2yzhTZk)  
