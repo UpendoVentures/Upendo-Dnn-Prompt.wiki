@@ -22,8 +22,9 @@ If successful, you'll see a message like below in the Prompt window.
 **When there are packages found***  
 (the listing of the files, then...)  
 ```  
-Matches were found for your query.  
+Matches were found for your query.  Matches were found for your query. The files/folder queried has approximately 28.42 MB of files.
 ```  
+In the example above, the folder size will be unique to your instance. It will likely be a much larger number in most cases.  
 
 **When there are NO packages found***  
 ```  
