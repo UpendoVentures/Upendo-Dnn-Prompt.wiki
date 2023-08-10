@@ -3,6 +3,10 @@ When used, this command will enable or disable the CAPTCHA features on the login
 
 **WARNING:**  When running this command, it will clear the data cache.  For most use cases, you may not notice the impact, but it can create a very temporary performance degradation on the next few page loads.  
 
+## Added In Version  
+
+- Upendo DNN Prompt v1.5.0  
+
 ## Command 
 
 | **Command**  | **Description**                                                                                     |
