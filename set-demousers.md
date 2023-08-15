@@ -38,6 +38,8 @@ Error creating user: Jane Doe (jdoe@example.com).
 ## Additional Notes   
 The password for each user account is the same.  See the command notes above.  
 
+This command has a companion command, [`delete-demousers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-demousers).  The `delete-demousers` command will remove the users created by the `set-demousers` command, here.  
+
 ### Screenshots  
 
 **Users Created and Deleted**  
