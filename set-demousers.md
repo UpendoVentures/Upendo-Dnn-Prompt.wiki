@@ -33,7 +33,7 @@ Error Creating User:
 ```bash  
 Error creating user: Jane Doe (jdoe@example.com).  
 ```  
-(__if this happens, check the Admin Log to see why, or run `[set-debug](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-debug)` and then check the Log4NET log file for more details.__)  
+(__if this happens, check the Admin Log to see why, or run [`set-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-debug) and then check the Log4NET log file for more details.__)  
 
 ## Additional Notes   
 The password for each user account is the same.  See the command notes above.  
