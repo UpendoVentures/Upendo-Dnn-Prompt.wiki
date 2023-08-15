@@ -1,5 +1,1 @@
-Are you getting any value out of this content and/or the source code here?  
-
-**Please** consider becoming a sponsor. Any amount is appreciated! 
-
-[Sponsor Our Work](https://github.com/sponsors/UpendoVentures)  
+[![image](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/assets/938023/589b8690-6637-45b3-9125-69dfec61bfc7)](https://github.com/sponsors/UpendoVentures)  
