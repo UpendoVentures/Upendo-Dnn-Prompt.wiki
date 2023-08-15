@@ -16,6 +16,7 @@ This extension for DNN installs the following commands in your DNN site.
 * [`list-themes`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-themes)  
 * [`set-captcha`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-captcha)  
 * [`set-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-debug)  
+* [`set-demousers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-demousers)  
 * [`set-popups`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-popups)  
 
 ## Video: How to Use DNN Prompt  
