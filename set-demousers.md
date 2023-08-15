@@ -5,7 +5,7 @@ This is not meant to be used in production, necessarily.  Instead, the intent is
 
 ## Added In Version  
 
-- [Upendo DNN Prompt v1.6.0](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/releases/tag/01.05.00)  
+- [Upendo DNN Prompt v1.6.0](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/releases/tag/01.06.00)  
 
 ## Command 
 
