@@ -19,6 +19,7 @@ This extension for DNN installs the following commands in your DNN site.
 * [`set-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-debug)  
 * [`set-demousers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-demousers)  
 * [`set-popups`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-popups)  
+* [`set-testusers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-testusers)  
 
 ## Video: How to Use DNN Prompt  
 
