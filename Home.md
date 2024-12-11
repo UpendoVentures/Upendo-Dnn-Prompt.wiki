@@ -16,6 +16,7 @@ This extension for DNN installs the following commands in your DNN site.
 * [`list-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-debug)  
 * [`list-packages`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-packages)  
 * [`list-themes`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-themes)  
+* [`password-reset`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/password-reset)  
 * [`set-captcha`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-captcha)  
 * [`set-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-debug)  
 * [`set-demousers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-demousers)  
