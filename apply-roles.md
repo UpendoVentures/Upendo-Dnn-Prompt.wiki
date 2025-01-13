@@ -39,14 +39,14 @@ None.
 
 ### Screenshots  
 
-**Example: Command Use**
+**Example: Command Use**  
 ![upendo-prompt-applyroles](https://github.com/user-attachments/assets/44a1c86b-cd08-42e6-be3b-754a3d692022)
 
 **Example: Help**  
 ![upendo-prompt-applyroles-help-output](https://github.com/user-attachments/assets/7fc5ff24-d674-4668-8602-f1ce50ac16b3)  
 
-**Example: Success**
-![upendo-prompt-applyroles-success-output](https://github.com/user-attachments/assets/64338bb6-ee2a-47f6-b801-71da1b4db8ef)
+**Example: Success**  
+![upendo-prompt-applyroles-success-output](https://github.com/user-attachments/assets/64338bb6-ee2a-47f6-b801-71da1b4db8ef)  
 
 **Example: New Role Created & Applied**  
-![upendo-prompt-applyroles-new-role-applied](https://github.com/user-attachments/assets/9df54828-21e9-4a36-a209-36459ea16266)
+![upendo-prompt-applyroles-new-role-applied](https://github.com/user-attachments/assets/9df54828-21e9-4a36-a209-36459ea16266)  
