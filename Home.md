@@ -7,6 +7,7 @@ See the video below for a quick demo of how it works!
 # Prompt Commands  
 This extension for DNN installs the following commands in your DNN site.  
 
+* [`apply-roles`](apply-roles)  
 * [`delete-demousers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-demousers)  
 * [`delete-packages`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-packages)  
 * [`delete-tempfolder`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-tempfolder)  
