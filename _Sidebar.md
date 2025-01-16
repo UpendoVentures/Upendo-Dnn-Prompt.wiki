@@ -1,3 +1,22 @@
-* [Wiki Homepage](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki)  
+## Wiki Home
+* [Home](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki)  
+
+## Commands  
+* [`apply-roles`](apply-roles)  
+* [`delete-demousers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-demousers)  
+* [`delete-packages`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-packages)  
+* [`delete-tempfolder`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-tempfolder)  
+* [`delete-testusers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-testusers)  
+* [`impersonate`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/impersonate)  
+* [`list-availablepackages`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-availablepackages)  
+* [`list-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-debug)  
+* [`list-packages`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-packages)  
+* [`list-themes`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-themes)  
+* [`password-reset`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/password-reset)  
+* [`set-captcha`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-captcha)  
+* [`set-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-debug)  
+* [`set-demousers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-demousers)  
+* [`set-popups`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-popups)  
+* [`set-testusers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-testusers) 
 
 [![image](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/assets/938023/589b8690-6637-45b3-9125-69dfec61bfc7)](https://github.com/sponsors/UpendoVentures)  
