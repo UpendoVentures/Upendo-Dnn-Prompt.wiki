@@ -1,5 +1,6 @@
 ## Wiki Home
 * [Home](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki)  
+* [How to Use Upendo DNN Prompt](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki#video-how-to-use-dnn-prompt)  
 
 ## Commands  
 * [`apply-roles`](apply-roles)  
