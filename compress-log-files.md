@@ -10,6 +10,7 @@ There is a complimentary scheduled job that is automatically installed and confi
 ## Added In Version  
 
 - [Upendo DNN Prompt v1.9.0](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/releases/tag/01.09.00)  
+- [Upendo DNN Prompt v1.9.1](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/releases/tag/01.09.01) (`-scheduler` flag)  
 
 ## Command 
 
@@ -18,7 +19,11 @@ There is a complimentary scheduled job that is automatically installed and confi
 | `compress-log-files` | This command will archive all prior month log files on the server, and then delete them after being zipped into a single zip file. |
 
 ## Arguments  
-This prompt does not have any flags at this time. 
+The flags below can help you determine exactly how to use this prompt.  
+
+| **Flag**  | **Type** | **Default** | **Description**                                                                                                                      |
+|-----------|----------|-------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| `--scheduler`  | String   | (none)     | The --scheduler flag toggles the underling scheduled job. If choosing `enable`, the scheduled job will be disabled. If `disable` is specified, the scheduled job will be disabled. In both cases, the scheduled job will be created if it doesn't exist. |
 
 ## Output  
 If successful, you'll see a message like below in the Prompt window.  
@@ -36,8 +41,6 @@ If any errors occur, the message below may be displayed.
 ```  
 An error occurred. Please check the log files to find and resolve the issue.
 ```  
-
-
 
 ## Additional Notes  
 None at this time.  
