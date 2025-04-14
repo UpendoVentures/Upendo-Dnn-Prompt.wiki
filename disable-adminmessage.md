@@ -6,7 +6,7 @@ This command does not require any parameters and will apply the setting to all m
 
 ## Added In Version  
 
-- [Upendo DNN Prompt v1.9.1](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/releases/tag/01.09.01)  
+- [Upendo DNN Prompt v1.10.00](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/releases/tag/01.10.00)  
 
 ## Command 
 
