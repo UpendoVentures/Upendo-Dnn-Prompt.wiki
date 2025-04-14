@@ -13,6 +13,7 @@ This extension for DNN installs the following commands in your DNN site.
 * [`delete-packages`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-packages)  
 * [`delete-tempfolder`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-tempfolder)  
 * [`delete-testusers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/delete-testusers)  
+* [`disable-adminmessage`](disable-adminmessage)  
 * [`impersonate`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/impersonate)  
 * [`list-availablepackages`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-availablepackages)  
 * [`list-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/list-debug)  
