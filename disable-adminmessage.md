@@ -35,3 +35,4 @@ Successfully updated 0 modules to hide the admin message.
 
 Below is an example of the success message displayed after running the command:
 
+![image](https://github.com/user-attachments/assets/c22c9736-93b1-4171-be8b-c6f51e1f0dff)
