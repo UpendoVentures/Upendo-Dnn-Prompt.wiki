@@ -23,7 +23,10 @@ This extension for DNN installs the following commands in your DNN site.
 * [`set-captcha`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-captcha)  
 * [`set-debug`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-debug)  
 * [`set-demousers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-demousers)  
+- [`set-largefileupload`](set-largefileupload) - Toggles the upload limits needed to install larger extension packages.  
+- [`set-localsmtpfolder`](set-localsmtpfolder) - Toggles local SMTP pickup delivery using an `_SMTP` folder in the website root.  
 * [`set-popups`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-popups)  
+- [`set-rememberlogin`](set-rememberlogin) - Toggles longer Remember Login timeout values.  
 * [`set-testusers`](https://github.com/UpendoVentures/Upendo-Dnn-Prompt/wiki/set-testusers)  
 
 ## Video: How to Use DNN Prompt  
